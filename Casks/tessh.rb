@@ -1,6 +1,6 @@
 cask "tessh" do
-  version "1.7.3,42"
-  sha256 "69cefd3914750b1a0b4e51635161c22a256a92cef5e6ce0d5fc9252b4fa9b1ff"
+  version "1.8,43"
+  sha256 "ca75382d0d52913cfedc9bbdc11f45eb3a627fc41da47fdd4d46189cc4f51466"
 
   url "https://tessh.dev/updates/mac/Tessh-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Tessh"
